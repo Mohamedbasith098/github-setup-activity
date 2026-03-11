@@ -1,49 +1,169 @@
 # github-setup-activity
 Repository created for GitHub Setup Activity assignment
 
-Here is a simple README.md content you can copy and paste when creating your repository
+---
 
-Project Title
+GitHub Setup Activity
 
-GitHub Setup Activity – Sample Repository
+Introduction
 
-Description:
+Git is a version control system used to track changes in files and manage code efficiently. It helps developers collaborate and maintain different versions of a project.
+GitHub is an online platform that hosts Git repositories and allows developers to store, manage, and share their code with others.
 
-This repository was created as part of a GitHub setup activity to learn the basics of version control and repository management using GitHub.
-
-Objectives:
-
-To create a GitHub account
-
-To understand the concept of repositories
-
-To upload files to a repository
-
-To learn the basic features of GitHub
+Git and GitHub are widely used in software development, academic projects, and internships because they help organize projects and enable collaboration among developers.
 
 
-Tools Used
+---
 
-Git – Version control system
+Creating a GitHub Account
 
-GitHub – Online repository platform
+Steps to create a GitHub account:
 
-Visual Studio Code – Code editor
-
-
-Files in this Repository
-
-README.md – Information about the project
-
-sample.txt – Sample file uploaded for demonstration
+1. Go to the official GitHub website.
 
 
-Author
+2. Click the Sign Up button.
 
-Name: Mohamed Basith
-Department: civil engineering 
-Year: first year 
 
-Conclusion:
+3. Enter your email address, username, and password.
 
-This repository demonstrates the basic setup of a GitHub project including profile creation, repository creation, and uploading files.
+
+4. Verify your email address.
+
+
+5. Complete the profile by adding:
+
+Profile photo
+
+Short bio
+
+Email and other links
+
+
+
+
+Choosing a professional username is important because it may be used in resumes or portfolios.
+
+
+---
+
+Repository Basics
+
+What is a Repository?
+
+A repository (repo) is a storage space where project files, code, and documentation are kept.
+
+Creating a Repository
+
+Steps to create a repository:
+
+1. Log in to GitHub.
+
+
+2. Click New Repository.
+
+
+3. Enter a repository name.
+
+
+4. Add a description if required.
+
+
+5. Choose repository visibility (Public or Private).
+
+
+6. Select Initialize with README.
+
+
+7. Click Create Repository.
+
+
+
+Repository Visibility
+
+Public Repository – Anyone can view the project.
+
+Private Repository – Only the owner or invited collaborators can access it.
+
+
+
+---
+
+GitHub Features
+
+Some important features of GitHub include:
+
+Commit and Push – Save and upload changes to the repository.
+
+Branching – Work on different versions of a project without affecting the main project.
+
+Issues and Discussions – Report problems and discuss improvements.
+
+Viewing Projects – Explore projects and learn from other developers.
+
+
+
+---
+
+Connecting GitHub with Local System
+
+To connect GitHub with a computer, developers install Git and use development tools like Visual Studio Code or GitHub Desktop.
+
+Steps:
+
+1. Install Git on the computer.
+
+
+2. Open GitHub Desktop or Visual Studio Code.
+
+
+3. Connect the local project folder with the GitHub repository.
+
+
+4. Upload files to the repository.
+
+
+
+
+---
+
+Hands-on Activity
+
+In this activity, the following tasks were completed:
+
+Created a GitHub account.
+
+Completed profile setup with photo and bio.
+
+Created a new repository with README file.
+
+Uploaded a sample file (text file/code file).
+
+Shared the repository link for submission.
+
+
+
+---
+
+Responsible and Professional Usage
+
+While using GitHub, it is important to follow professional practices:
+
+Write clear and meaningful commit messages.
+
+Keep repositories organized and structured.
+
+Avoid plagiarism of code or content.
+
+Follow proper digital etiquette while collaborating.
+
+
+
+---
+
+Conclusion
+
+The GitHub setup activity helped in understanding the basics of Git and GitHub. It provided practical knowledge about creating repositories, uploading files, and managing projects. These skills are important for academic projects, teamwork, and future software development work.
+
+
+---
